@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'Inscription</title>
+    <style>
+        /* Basic CSS to make the table look closer to the image layout */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        td, th {
+            border: 1px solid #ccc;
+            padding: 5px;
+            text-align: left;
+        }
+        td:first-child {
+            background-color: #f7f7f7; /* Light background for labels */
+            font-weight: bold;
+            width: 30%; /* Adjust as needed */
+        }
+        input[type="text"], input[type="email"], input[type="url"], input[type="date"], select {
+            width: 98%;
+            padding: 3px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <table>
+            <tr>
+                <td>Nom</td>
+                <td><input type="text" id="nom" name="nom"></td>
+            </tr>
+
+            <tr>
+                <td>Prénom</td>
+                <td><input type="text" id="prenom" name="prenom"></td>
+            </tr>
+
+            <tr>
+                <td>Sexe</td>
+                <td>
+                    <input type="radio" id="feminin" name="sexe" value="Féminin">
+                    <label for="feminin">Féminin</label>
+                    <input type="radio" id="masculin" name="sexe" value="Masculin">
+                    <label for="masculin">Masculin</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Date de naissance</td>
+                <td>
+                    <input type="text" id="date_naissance" name="date_naissance" placeholder="jj/mm/aaaa" style="width: 150px;">
+                    </td>
+            </tr>
+
+            <tr>
+                <td>Niveau d'étude</td>
+                <td>
+                    <select id="niveau_etude" name="niveau_etude">
+                        <option value="3eme_college" selected>3ème année Collège</option>
+                        <option value="4eme_college">4ème année Collège</option>
+                        <option value="bac">Baccalauréat</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Spécialité</td>
+                <td><input type="text" id="specialite" name="specialite"></td>
+            </tr>
+
+            <tr>
+                <td>Téléphone</td>
+                <td><input type="text" id="telephone" name="telephone"></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email" id="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td>Site web personnel</td>
+                <td><input type="url" id="site_web" name="site_web"></td>
+            </tr>
+
+            <tr>
+                <td>Adresse</td>
+                <td><input type="text" id="adresse" name="adresse"></td>
+            </tr>
+
+            <tr>
+                <td>Photo</td>
+                <td>
+                    <input type="file" id="photo" name="photo">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
